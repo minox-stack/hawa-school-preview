@@ -1,0 +1,5 @@
+/* شريط المعاينة. ينزلق أفقيا في الهاتف حتى لا يأكل الشاشة */
+.pv-bar { display: flex; align-items: center; justify-content: safe center; gap: .5rem; padding: .45rem .8rem; overflow-x: auto; scrollbar-width: none; background: #fff0c9; color: #573500; font-size: .92rem; white-space: nowrap; } .pv-bar::-webkit-scrollbar { display: none; } .pv-bar form { display: contents; }
+.pv-bar :is(a, button) { flex: none; min-height: 40px; display: grid; place-items: center; padding: 0 .95rem; border: 0; border-radius: 11px; background: #fff; color: #10214f; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; } .pv-bar button { color: #8b0f1c; } .pv-bar :is(a, button):hover { background: #1b4fd1; color: #fff; }
+.pv-toast { position: fixed; z-index: 100; bottom: 6rem; left: 50%; transform: translate(-50%, 400%); width: max-content; max-width: calc(100vw - 2rem); padding: .75rem 1.3rem; border-radius: 16px; background: #10214f; color: #fff; font-weight: 600; text-align: center; box-shadow: 0 16px 34px -12px rgb(0 0 0 / .5); transition: transform .35s; } .pv-toast.on { transform: translate(-50%, 0); }
+@media print { .pv-bar { display: none; } }
